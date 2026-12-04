@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicio 16 - Barras de carga</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  .fila { margin-bottom: 20px; }
+  progress, meter { width: 300px; height: 24px; vertical-align: middle; }
+  button { padding: 6px 14px; font-size: 15px; margin-left: 8px; }
+  .mensaje { margin-left: 10px; color: #2a7a2a; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="fila">
+  <progress id="barraProgress" value="0" max="100"></progress>
+  <button id="botonDescargar">descargar</button>
+  <span class="mensaje" id="mensajeProgress"></span>
+</div>
+
+<div class="fila">
+  <meter id="barraMeter" min="0" max="100" value="0"></meter>
+  <button id="botonCargar">cargar</button>
+  <span class="mensaje" id="mensajeMeter"></span>
+</div>
+
+<script src="ejercicio16.js"></script>
+
+</body>
+</html>

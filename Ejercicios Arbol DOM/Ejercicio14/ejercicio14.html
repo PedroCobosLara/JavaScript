@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicio 14 - Menú acordeón</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+
+  .menu { list-style: none; padding: 0; margin: 0; width: 220px; }
+  .menu li { margin: 0; }
+
+  .cabecera, .enlaceDirecto {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-bottom: 1px solid #555;
+    font-size: 15px;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .cabecera:hover, .enlaceDirecto:hover { background: #555; }
+
+  /* Submenú cerrado por defecto: altura 0 y animación suave */
+  .submenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background: #eee;
+  }
+  .submenu a {
+    display: block;
+    padding: 8px 14px 8px 28px;
+    color: #222;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+  }
+  .submenu a:hover { background: #ddd; }
+</style>
+</head>
+<body>
+
+<ul class="menu">
+  <li class="seccion">
+    <button class="cabecera">Inicio</button>
+    <ul class="submenu">
+      <li><a href="#">Portada</a></li>
+      <li><a href="#">Acerca de mi</a></li>
+      <li><a href="#">Mis fotos</a></li>
+    </ul>
+  </li>
+
+  <li class="seccion">
+    <button class="cabecera">Proyectos</button>
+    <ul class="submenu">
+      <li><a href="#">Web Apps</a></li>
+      <li><a href="#">Mobile Apps</a></li>
+      <li><a href="#">Juegos</a></li>
+    </ul>
+  </li>
+
+  <li class="seccion">
+    <button class="cabecera">Portfolio</button>
+    <ul class="submenu">
+      <li><a href="#">Páginas webs</a></li>
+      <li><a href="#">Software</a></li>
+    </ul>
+  </li>
+
+  <li>
+    <a class="enlaceDirecto" href="#">Contacto</a>
+  </li>
+</ul>
+
+<script src="ejercicio14.js"></script>
+
+</body>
+</html>

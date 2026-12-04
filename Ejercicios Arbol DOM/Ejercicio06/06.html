@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6 - Cambiar color de fondo</title>
+    <script defer src="06.js"></script>
+</head>
+<body>
+
+    <!--
+        BOTONES
+        Cada botón lleva un atributo "value" con el nombre de un color en inglés
+        (así CSS lo entiende directamente).
+        El texto que ve el usuario (entre las etiquetas) puede ser distinto
+        del value, aquí lo pongo en español.
+
+        Desde JS: document.querySelectorAll("button")
+        -> botones[0] ... botones[4]
+        Y para leer el color de cada botón: botones[0].value
+    -->
+
+    <button value="red">Rojo</button>
+    <button value="blue">Azul</button>
+    <button value="green">Verde</button>
+    <button value="yellow">Amarillo</button>
+    <button value="purple">Morado</button>
+
+    <!--
+        El fondo de la página es el del <body>.
+        Desde JS lo coges con: document.body
+        (también vale document.querySelector("body"))
+    -->
+
+</body>
+</html>

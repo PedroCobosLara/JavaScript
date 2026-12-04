@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4 - Galería de fotos</title>
+    <script defer src="ej04.js"></script>
+</head>
+<body>
+
+    <!--
+        IMAGEN DE LA GALERÍA
+        Solo hay UNA etiqueta <img>. La idea es que desde JavaScript
+        vayas cambiando su atributo src para mostrar una foto u otra.
+        Desde JS: document.querySelector("img")
+        Puedes cambiar la foto con: img.src = "ruta/nueva.jpg"
+        (o con setAttribute("src", ...), como hiciste con la tabla).
+
+        Pon aquí la primera foto. Cambia la ruta por una tuya,
+        o usa una de prueba como esta de internet.
+    -->
+    <img src="1.png" width="400" height="300" alt="Foto de la galería">
+
+    <br>
+
+    <!--
+        BOTONES
+        Desde JS: document.querySelectorAll("button")
+        -> botones[0] = retroceder, botones[1] = avanzar
+
+        El atributo "disabled" del botón de retroceder hace que
+        empiece deshabilitado. Tiene sentido porque al cargar la página
+        estamos en la primera foto y no hay ninguna anterior.
+        (Es lo que pide el apartado b del ejercicio.)
+    -->
+
+    <!-- Botón 1: foto anterior -->
+    <button disabled>Anterior</button>
+
+    <!-- Botón 2: foto siguiente -->
+    <button>Siguiente</button>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+El objetivo de este ejercicio es crear el efecto de menu. Para ello:
+
+1. Cuando se pulse el botón "Abrir Menu", debe aparecer el DIV menu de forma que TAPE el botón.
+2. Cuando se haga click FUERA del DIV menu, ese DIV debe cerrarse.
+3. Si hago click dentro de algunas de las opciones del menu (ojo, son botones tambien), debe aparecer un ALERT indicando el texto de la opción elegida.

@@ -1,0 +1,31 @@
+Apartado A:
+-----------
+Al hacer click en una celda, esa celda se pinta de AZUL
+El boton LIMPIAR pone todas las celdas en color blanco.
+
+Apartado B:
+-----------
+dado el array let colores = ['red','green', 'blue', 'yellow']
+Y una variable que indica el color a pintar.
+Al hacer click en una celda, esa celda se pinta del color que indica la variable 
+anterior.
+Para cambiar de color hay que pulsar el boton DERECHO del raton. 
+¿Como cambio de color?
+AL pulsar el boton derecho del raton, avanzo en el array de colores. AL llegar
+al final, empiezo por el principio.
+
+Apartado C:
+-----------
+De manera aleatoria, añade a una de las celdas la clase ACTIVA
+
+Usa los botones de la clase CONTROLES para mover "esa celda" por el tablero.
+Obviamente, no puede salirse del tablero
+
+
+Apartado D:
+-----------
+Igual que el apartado C pero ahora se mueve usando las teclas:
+W: arriba
+A: izquierda
+S: abajo
+D: derecha

@@ -1,0 +1,25 @@
+         /*
+            CLASE "uno"
+            El punto (.) indica que es una CLASE, no una etiqueta.
+            Se aplica a cualquier elemento que tenga class="uno".
+        */
+        .uno {
+            background-color: lightblue;   /* fondo */
+            border: 3px solid navy;         /* borde: grosor, tipo y color */
+            width: 300px;                   /* anchura */
+            color: navy;                    /* color de la letra */
+            font-size: 18px;                /* tamaño de la letra */
+        }
+
+        /*
+            CLASE "dos"
+            Tiene las MISMAS propiedades que "uno", pero con valores distintos,
+            para que se note bien el cambio al hacer click.
+        */
+        .dos {
+            background-color: gold;
+            border: 5px dashed darkred;
+            width: 500px;
+            color: darkred;
+            font-size: 28px;
+        }

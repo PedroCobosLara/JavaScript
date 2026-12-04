@@ -1,0 +1,98 @@
+:root {
+  --colorFondo: #f2f4f8;
+  --colorTarjeta: #ffffff;
+  --colorTexto: #1f2937;
+  --colorTextoSuave: #6b7280;
+  --colorPrimario: #3b82f6;
+  --colorPrimarioHover: #2563eb;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: var(--colorFondo);
+  color: var(--colorTexto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Tarjeta de perfil */
+#perfil {
+  width: 100%;
+  max-width: 320px;
+  padding: 2rem 1.5rem;
+  background-color: var(--colorTarjeta);
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--colorPrimario);
+  margin-bottom: 1rem;
+}
+
+#nombre {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#descripcion {
+  color: var(--colorTextoSuave);
+  font-size: 1rem;
+}
+
+/* Botones */
+button {
+  padding: 0.6rem 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--colorPrimario);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: var(--colorPrimarioHover);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--colorPrimarioHover);
+  outline-offset: 2px;
+}
+
+/* Clase auxiliar por si el JS oculta con classList.toggle("oculto") */
+.oculto {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  button {
+    width: 100%;
+    max-width: 320px;
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2 - Tabla</title>
+    <script defer src="02.js"></script>
+</head>
+<body>
+
+    <!--
+        TABLA 4x4
+        Los estilos se ponen con ATRIBUTOS HTML (no con CSS), como pide el enunciado:
+        - border="1"    -> borde de 1px
+        - width="300"   -> anchura de 300px
+        - height="300"  -> altura de 300px
+        - align="center" -> alineación al centro
+        Estos atributos están obsoletos en HTML5, pero se siguen interpretando
+        y son los que pide el ejercicio.
+    -->
+    <table border="1" width="300" height="300" align="center">
+
+        <!-- Fila 1 -->
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+
+        <!-- Fila 2 -->
+        <tr>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+        </tr>
+
+        <!-- Fila 3 -->
+        <tr>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+            <td>12</td>
+        </tr>
+
+        <!-- Fila 4 -->
+        <tr>
+            <td>13</td>
+            <td>14</td>
+            <td>15</td>
+            <td>16</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <!--
+        BOTONES
+        Como no llevan id, desde JavaScript los puedes coger con:
+        document.querySelectorAll("button")  -> devuelve los 3 en orden [0], [1], [2]
+        o también con: document.querySelector("button:nth-of-type(1)")
+    -->
+
+    <!-- Botón 1: mostrar/cambiar anchura y altura -->
+    <button>Cambiar ancho y alto</button>
+
+    <!-- Botón 2: mostrar/cambiar el borde -->
+    <button>Cambiar borde</button>
+
+    <!-- Botón 3: alternar la alineación (center -> right -> left -> center...) -->
+    <button>Cambiar alineación</button>
+
+</body>
+</html>
