@@ -30,40 +30,9 @@ El objetivo es reunir en un mismo lugar el material de estudio y los ejercicios 
 | 💻 **Programación básica** | Variables, constantes, operadores, condicionales, bucles, funciones y validación de datos. |
 | 🌳 **Árbol DOM** | Selección, modificación, creación y eliminación de elementos HTML. |
 | ⚡ **Eventos** | Interacciones con el ratón, propagación de eventos y gestión de acciones. |
+|  **Formularios** | Regex y validacion de formularios |
 | 🧩 **Prácticas** | Ejercicios que combinan lógica de programación y manipulación del DOM. |
 | 📝 **Teoría** | Apuntes y documentos PDF de consulta y repaso. |
-
-### 💻 Programación básica
-
-`let` · `const` · `if / else` · `switch` · `for` · `do / while` · `prompt()` · `alert()`
-
-### 🌳 Árbol DOM
-
-| Ejemplos prácticos | Conceptos |
-| :--- | :--- |
-| 🔗 Enlaces y tablas | Atributos HTML |
-| 🔢 Contadores y galerías | Contenido dinámico |
-| 🎨 Colores y estilos | Modificación de CSS |
-| 🖼️ Movimiento de imágenes | Posicionamiento |
-| 📂 Menús desplegables | Visibilidad de elementos |
-| ⏳ Barras de progreso | Temporizadores |
-| 👤 Perfiles y listas de tareas | Gestión de nodos |
-
-`querySelector()` · `getElementById()` · `createElement()` · `appendChild()` · `textContent`
-
-### ⚡ Eventos
-
-- Menús interactivos y cierre al pulsar fuera.
-- Tableros con cambio de color y movimiento entre celdas.
-- Propagación de eventos y control de acciones del ratón.
-
-`addEventListener()` · `onclick` · `stopPropagation()` · `preventDefault()`
-
-### 📝 Teoría y apuntes
-
-![PDF](https://img.shields.io/badge/Apuntes-PDF-D32F2F?style=flat-square&logo=adobeacrobatreader&logoColor=white)
-
-Material de consulta sobre JavaScript, el árbol DOM, la gestión de nodos y los eventos, junto con documentación de repaso y recuperación.
 
 ---
 
