@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejercicio 12: validación de formulario</title>
+    <link rel="stylesheet" href="../formularios.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Validación de formulario</h1>
+        <form action="correcto.html" novalidate>
+            <label for="dni">DNI (8 cifras y una letra)</label>
+            <input id="dni" type="text" aria-describedby="error-dni">
+            <span class="error" id="error-dni"></span>
+            <label for="nombre">Nombre (uno o dos nombres)</label>
+            <input id="nombre" type="text" aria-describedby="error-nombre">
+            <span class="error" id="error-nombre"></span>
+            <label for="apellidos">Apellidos (uno o dos apellidos)</label>
+            <input id="apellidos" type="text" aria-describedby="error-apellidos">
+            <span class="error" id="error-apellidos"></span>
+            <label for="fecha">Fecha de nacimiento (dd/mm/yyyy)</label>
+            <input id="fecha" type="text" placeholder="31/12/2000" aria-describedby="error-fecha">
+            <span class="error" id="error-fecha"></span>
+            <label for="web">Web personal (https://www.ejemplo.com)</label>
+            <input id="web" type="url" aria-describedby="error-web">
+            <span class="error" id="error-web"></span>
+            <label for="clave">Contraseña (entre 8 y 12 caracteres)</label>
+            <input id="clave" type="password" autocomplete="new-password" aria-describedby="error-clave">
+            <span class="error" id="error-clave"></span>
+            <button type="reset">Restablecer</button>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>

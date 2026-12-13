@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejercicio 8: publicar mensajes</title>
+    <link rel="stylesheet" href="../formularios.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Publicar mensajes</h1>
+        <form>
+            <label for="mensaje">Mensaje (se publicarán los primeros 50 caracteres)</label>
+            <textarea id="mensaje" maxlength="100" rows="4"></textarea>
+            <span id="contador">0 / 100</span>
+            <button>Publicar</button>
+        </form>
+        <h2>Publicaciones</h2>
+        <div id="publicaciones"></div>
+    </main>
+</body>
+</html>

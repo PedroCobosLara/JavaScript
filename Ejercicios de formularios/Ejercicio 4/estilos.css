@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 34rem;
+    margin: auto;
+    padding: 1.25rem;
+    background: #ecf5f6;
+    color: #20304a;
+    font-family: system-ui, sans-serif;
+}
+
+#cambio {
+    color: #26565c;
+    font-weight: 600;
+}
+
+.conversion {
+    display: grid;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    padding: 1.25rem;
+    border-radius: 1rem;
+    background: white;
+}
+
+.conversion > h3 {
+    margin: 0 0 0.5rem;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #79869a;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+input[readonly] {
+    background: #edf2f7;
+}
+
+button {
+    background: #4338a8;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #332986;
+}
+
+:focus-visible {
+    outline: 3px solid #116b75;
+    outline-offset: 2px;
+}

@@ -1,0 +1,50 @@
+body {
+    max-width: 32rem;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    background: #ecf5f6;
+    color: #20304a;
+    font-family: system-ui, sans-serif;
+}
+
+form {
+    display: grid;
+    gap: 0.6rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 1rem;
+}
+
+.ayuda {
+    margin: 0 0 0.5rem;
+}
+
+form > label {
+    font-weight: 600;
+}
+
+input {
+    min-width: 0;
+    padding: 0.65rem;
+    border: 1px solid #79869a;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+input[type="button"] {
+    margin-top: 0.5rem;
+    background: #4338a8;
+    color: white;
+    cursor: pointer;
+}
+
+input:disabled {
+    background: #e2e8f0;
+    color: #475569;
+    cursor: default;
+}
+
+input:focus-visible {
+    outline: 3px solid #116b75;
+    outline-offset: 2px;
+}
