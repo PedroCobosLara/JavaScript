@@ -27,12 +27,12 @@ El objetivo es reunir en un mismo lugar el material de estudio y los ejercicios 
 
 | Bloque | Contenido |
 | :--- | :--- |
-| 💻 **Programación básica** | Variables, constantes, operadores, condicionales, bucles, funciones y validación de datos. |
-| 🌳 **Árbol DOM** | Selección, modificación, creación y eliminación de elementos HTML. |
-| ⚡ **Eventos** | Interacciones con el ratón, propagación de eventos y gestión de acciones. |
-|  **Formularios** | Regex y validacion de formularios |
-| 🧩 **Prácticas** | Ejercicios que combinan lógica de programación y manipulación del DOM. |
-| 📝 **Teoría** | Apuntes y documentos PDF de consulta y repaso. |
+| **Programación básica** | Variables, constantes, operadores, condicionales, bucles, funciones y validación de datos. |
+| **Árbol DOM** | Selección, modificación, creación y eliminación de elementos HTML. |
+| **Eventos** | Interacciones con el ratón, propagación de eventos y gestión de acciones. |
+| **Formularios** | Regex y validacion de formularios |
+| **Prácticas** | Ejercicios que combinan lógica de programación y manipulación del DOM. |
+| **Teoría** | Apuntes y documentos PDF de consulta y repaso. |
 
 ---
 
