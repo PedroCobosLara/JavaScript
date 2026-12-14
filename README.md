@@ -1,82 +1,79 @@
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="95" alt="JavaScript">
+<img src="./assets/javascript-header.svg" alt="JavaScript · DAW — Ejercicios, prácticas y teoría" width="100%">
 
-# JAVASCRIPT · DAW
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330)
+![HTML5](https://img.shields.io/badge/HTML5-323330?style=for-the-badge&logo=html5&logoColor=F7DF1E)
+![CSS3](https://img.shields.io/badge/CSS3-323330?style=for-the-badge&logo=css&logoColor=F7DF1E)
+![DAW](https://img.shields.io/badge/DAW-F7DF1E?style=for-the-badge)
 
-**Ejercicios · Prácticas · Teoría**
+![Última actualización](https://img.shields.io/github/last-commit/PedroCobosLara/JavaScript?style=flat-square&color=F7DF1E&label=Última%20actualización)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![DAW](https://img.shields.io/badge/DAW-Desarrollo_Web-222222?style=for-the-badge)
-
-[Contenido](#-contenido-del-repositorio) · [Ejecutar ejercicios](#-cómo-ejecutar-los-ejercicios) · [Recursos](#-recursos)
+[Repositorio](#01--sobre-el-repositorio) · [Contenido](#02--contenidos) · [Ejecutar ejercicios](#03--cómo-ejecutar-los-ejercicios) · [Recursos](#05--recursos)
 
 </div>
 
 ---
 
-## 📚 Sobre el repositorio
+## 01 · Sobre el repositorio
 
-Repositorio dedicado a recopilar los **ejercicios, tareas, prácticas y explicaciones de JavaScript realizados en clase** durante el ciclo de Desarrollo de Aplicaciones Web (DAW).
+Espacio académico donde recopilo ejercicios, tareas, prácticas y explicaciones de **JavaScript** del ciclo de **Desarrollo de Aplicaciones Web (DAW)**. Reúne material de consulta y actividades que abarcan desde la lógica básica hasta la interactividad en páginas web.
 
-El objetivo es reunir en un mismo lugar el material de estudio y los ejercicios prácticos, desde los fundamentos del lenguaje hasta la creación de páginas web interactivas.
+## 02 · Contenidos
 
-## 📂 Contenido del repositorio
+<!-- Añade una fila a esta tabla cuando incorpores un nuevo bloque temático. -->
 
-| Bloque | Contenido |
+| Bloque | Qué encontrarás |
 | :--- | :--- |
-| **Programación básica** | Variables, constantes, operadores, condicionales, bucles, funciones y validación de datos. |
-| **Árbol DOM** | Selección, modificación, creación y eliminación de elementos HTML. |
-| **Eventos** | Interacciones con el ratón, propagación de eventos y gestión de acciones. |
-| **Formularios** | Regex y validacion de formularios |
-| **Prácticas** | Ejercicios que combinan lógica de programación y manipulación del DOM. |
-| **Teoría** | Apuntes y documentos PDF de consulta y repaso. |
+| 🟨 **Programación básica** | Variables, constantes, operadores, estructuras de control, funciones y comprobación de datos. |
+| 🌳 **Árbol DOM** | Acceso a elementos HTML y operaciones para modificarlos, crearlos o eliminarlos. |
+| ⚡ **Eventos** | Acciones del usuario, eventos del ratón y propagación. |
+| 📝 **Formularios** | Expresiones regulares y validación de campos. |
+| 🧩 **Prácticas** | Actividades que integran programación y DOM. |
+| 📚 **Teoría** | Documentación PDF y apuntes para estudiar y repasar. |
 
 ---
 
-## 🚀 Cómo ejecutar los ejercicios
+## 03 · Cómo ejecutar los ejercicios
 
-### 1. Descargar el repositorio
+**1. Descarga el repositorio** mediante `Code → Download ZIP` y descomprime el contenido, o clónalo:
 
-Desde GitHub, pulsa **Code → Download ZIP** y descomprime el archivo.
+```bash
+git clone https://github.com/PedroCobosLara/JavaScript.git
+```
 
-### 2. Abrir un ejercicio
+**2. Abre el ejercicio** que quieras consultar: localiza su archivo `.html` y ejecútalo en el navegador. Conserva la ubicación relativa de los scripts, estilos e imágenes.
 
-Localiza el archivo `.html` del ejercicio que quieras visualizar y ábrelo con tu navegador. Mantén los archivos `.js`, `.css` y las imágenes en sus ubicaciones originales.
+<details>
+<summary><b>💻 Alternativa: Visual Studio Code + Live Server</b></summary>
 
-### 3. Utilizar Visual Studio Code (opcional)
+1. Abre la carpeta del repositorio en VS Code.
+2. Instala la extensión Live Server.
+3. Haz clic derecho en el HTML y selecciona **Open with Live Server**.
 
-Abre la carpeta del repositorio en VS Code e instala la extensión **Live Server**. Pulsa con el botón derecho sobre el HTML y selecciona **Open with Live Server**.
+</details>
 
 > [!TIP]
-> Pulsa `F12` y abre la pestaña **Consola** para consultar errores y comprobar el comportamiento de JavaScript.
+> Utiliza `F12` y la pestaña **Consola** para revisar errores y resultados de JavaScript.
 
 > [!NOTE]
-> Los ejercicios incluidos utilizan JavaScript en el navegador. No es necesario instalar XAMPP, Node.js ni configurar una base de datos para ejecutarlos.
+> Las prácticas actuales se ejecutan en el navegador; no requieren XAMPP, Node.js ni una base de datos.
 
----
-
-## 🛠️ Tecnologías utilizadas
+## 04 · Tecnologías
 
 <div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5">
-&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="64" alt="JavaScript"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5"> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" alt="CSS3">
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" alt="JavaScript">
 
-**HTML5 · CSS3 · JavaScript**
-
+**JavaScript · HTML5 · CSS3**
 </div>
 
-## 🔗 Recursos
+## 05 · Recursos
 
-[![MDN](https://img.shields.io/badge/MDN-JavaScript-black?style=for-the-badge&logo=mdnwebdocs&logoColor=white)](https://developer.mozilla.org/es/docs/Web/JavaScript)
-[![DOM](https://img.shields.io/badge/MDN-DOM-F7DF1E?style=for-the-badge)](https://developer.mozilla.org/es/docs/Web/API/Document_Object_Model)
-[![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge)](https://code.visualstudio.com/)
+[![MDN JavaScript](https://img.shields.io/badge/MDN-JavaScript-F7DF1E?style=for-the-badge&logo=mdnwebdocs&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![MDN DOM](https://img.shields.io/badge/MDN-DOM-323330?style=for-the-badge)](https://developer.mozilla.org/es/docs/Web/API/Document_Object_Model)
+[![VS Code](https://img.shields.io/badge/Visual_Studio_Code-323330?style=for-the-badge)](https://code.visualstudio.com/)
 
 ---
 
@@ -84,8 +81,10 @@ Abre la carpeta del repositorio en VS Code e instala la extensión **Live Server
 
 **Pedro Cobos Lara · Desarrollo de Aplicaciones Web**
 
-[![GitHub](https://img.shields.io/badge/GitHub-PedroCobosLara-181717?style=for-the-badge&logo=github)](https://github.com/PedroCobosLara)
+[![GitHub](https://img.shields.io/badge/GitHub-PedroCobosLara-F7DF1E?style=for-the-badge&logo=github&logoColor=black)](https://github.com/PedroCobosLara)
 
 <sub>Repositorio académico · En constante aprendizaje y actualización</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F7DF1E&height=90&section=footer" width="100%" alt="">
 
 </div>
