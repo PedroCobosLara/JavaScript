@@ -25,12 +25,12 @@ Espacio académico donde recopilo ejercicios, tareas, prácticas y explicaciones
 
 | Bloque | Qué encontrarás |
 | :--- | :--- |
-| 🟨 **Programación básica** | Variables, constantes, operadores, estructuras de control, funciones y comprobación de datos. |
-| 🌳 **Árbol DOM** | Acceso a elementos HTML y operaciones para modificarlos, crearlos o eliminarlos. |
-| ⚡ **Eventos** | Acciones del usuario, eventos del ratón y propagación. |
-| 📝 **Formularios** | Expresiones regulares y validación de campos. |
-| 🧩 **Prácticas** | Actividades que integran programación y DOM. |
-| 📚 **Teoría** | Documentación PDF y apuntes para estudiar y repasar. |
+| **Programación básica** | Variables, constantes, operadores, estructuras de control, funciones y comprobación de datos. |
+| **Árbol DOM** | Acceso a elementos HTML y operaciones para modificarlos, crearlos o eliminarlos. |
+| **Eventos** | Acciones del usuario, eventos del ratón y propagación. |
+| **Formularios** | Expresiones regulares y validación de campos. |
+| **Prácticas** | Actividades que integran programación y DOM. |
+| **Teoría** | Documentación PDF y apuntes para estudiar y repasar. |
 
 ---
 
