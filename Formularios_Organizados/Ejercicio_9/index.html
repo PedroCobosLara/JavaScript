@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejercicio 9: cambiar el color</title>
+    <link rel="stylesheet" href="../formularios.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="muestra"></div>
+    <main>
+        <h1>Cambia el color de la franja</h1>
+        <form>
+            <fieldset>
+                <legend>A. Elige un color con los botones</legend>
+                <label><input type="radio" name="color" value="coral" checked> Coral</label>
+                <label><input type="radio" name="color" value="turquoise"> Turquesa</label>
+                <label><input type="radio" name="color" value="gold"> Dorado</label>
+            </fieldset>
+            <label for="paleta">B. Elige un color de la lista</label>
+            <select id="paleta">
+                <option value="coral">Coral</option>
+                <option value="turquoise">Turquesa</option>
+                <option value="gold">Dorado</option>
+            </select>
+        </form>
+    </main>
+</body>
+</html>

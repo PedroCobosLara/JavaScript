@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejercicio 4: conversión de divisas</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Conversión de divisas</h1>
+    <p id="cambio">Cambio del ejercicio: 1 dólar = 0,83 euros.</p>
+
+    <h2>A. Una conversión por formulario</h2>
+    <form class="conversion">
+        <h3>De dólares a euros</h3>
+        <label for="dolares">Dólares de origen</label>
+        <input id="dolares" type="number" step="any" required>
+        <button>Convertir a euros</button>
+        <label for="resultado-euros">Resultado en euros</label>
+        <input id="resultado-euros" type="text" readonly>
+    </form>
+
+    <form class="conversion">
+        <h3>De euros a dólares</h3>
+        <label for="euros">Euros de origen</label>
+        <input id="euros" type="number" step="any" required>
+        <button>Convertir a dólares</button>
+        <label for="resultado-dolares">Resultado en dólares</label>
+        <input id="resultado-dolares" type="text" readonly>
+    </form>
+
+    <h2>B. Elige la conversión</h2>
+    <form id="con-selector" class="conversion">
+        <label for="sentido">Sentido de la conversión</label>
+        <select id="sentido">
+            <option value="EUR">De dólares a euros</option>
+            <option value="USD">De euros a dólares</option>
+        </select>
+        <label for="importe">Importe de origen</label>
+        <input id="importe" type="number" step="any" required>
+        <button>Convertir</button>
+        <label for="resultado">Importe convertido</label>
+        <input id="resultado" type="text" readonly>
+    </form>
+</body>
+</html>

@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 34rem;
+    margin: auto;
+    padding: 1.25rem;
+    background: #ecf5f6;
+    color: #20304a;
+    font-family: system-ui, sans-serif;
+}
+
+form {
+    display: grid;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    padding: 1.25rem;
+    border-radius: 1rem;
+    background: white;
+}
+
+h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+fieldset label {
+    display: block;
+    padding: 0.25rem;
+}
+
+textarea, button {
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+    background: #f0f3f8;
+}
+
+button {
+    border: 0;
+    background: #4338a8;
+    color: white;
+    cursor: pointer;
+}

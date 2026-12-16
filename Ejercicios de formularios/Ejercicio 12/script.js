@@ -2,66 +2,118 @@
  * 12.- Crea un formulario con DNI (8 cifras y una letra), nombre y apellidos
  * (una o dos palabras cada uno), fecha de nacimiento (dd/mm/yyyy), web personal
  * (https://www.algo.tresletras), contraseña (8 a 12 caracteres) y botones de
- * restablecer y enviar. En esta versión, valida los formatos con expresiones regulares.
- * Ningún campo puede quedar vacío. Ante un error, avisa con alert y devuelve
- * el foco al primer campo incorrecto. Si todo es correcto, abre la página de éxito.
+ * restablecer y enviar. En esta versión, valida los formatos con métodos de
+ * cadena, sin expresiones regulares. Ningún campo puede quedar vacío. Ante un
+ * error, avisa con alert y devuelve el foco al primer campo incorrecto. Si todo
+ * es correcto, abre la página de éxito.
  */
 let formulario = document.querySelector("form");
 
 let campos = formulario.querySelectorAll("input");
 
-// El signo + entre cadenas junta los fragmentos. new RegExp crea un único patrón.
-// En los patrones, ^ marca el inicio del texto y $ el final; test comprueba si el valor encaja.
-let patronDni = new RegExp(
-    "^[0-9]{8}" + // Exactamente ocho cifras al principio.
-    "[a-z]$",     // Una sola letra al final.
-    "i"           // Acepta mayúsculas y minúsculas.
-);
+// Devuelve true si el carácter recibido es una cifra del 0 al 9.
+function esNumero(caracter) {
+    return caracter >= "0" && caracter <= "9";
+}
 
-// String.raw conserva la barra de \p{L}, que representa cualquier letra Unicode.
-let palabra = String.raw`\p{L}+`; // El + dentro del patrón significa «una o más».
-let patronNombre = new RegExp(
-    "^" + palabra +                 // Primera palabra, obligatoria.
-    "(?: +" + palabra + ")?" +      // Segunda palabra con uno o más espacios delante; el grupo es opcional.
-    "$",
-    "u"                             // Activa la interpretación Unicode de \p{L}.
-);
+// Devuelve true si el carácter recibido es una letra de la A a la Z.
+function esLetra(caracter) {
+    return (caracter >= "A" && caracter <= "Z") ||
+        (caracter >= "a" && caracter <= "z");
+}
 
-let patronFecha = new RegExp(
-    "^[0-9]{2}/" + // Día: dos cifras y una barra.
-    "[0-9]{2}/" +  // Mes: dos cifras y otra barra.
-    "[0-9]{4}$"    // Año: cuatro cifras al final.
-);
-
-let patronWeb = new RegExp(
-    "^https://www[.]" +       // Prefijo obligatorio. [.] representa un punto literal.
-    "[a-z0-9]" +              // Primer carácter del dominio: letra o cifra.
-    "(?:[a-z0-9-]*[a-z0-9])?" + // Resto opcional: admite guiones dentro, pero no al final.
-    "[.][a-z]{3}$",           // Punto y extensión de exactamente tres letras.
-    "i"
-);
-
-// El punto admite cualquier carácter del input; {8,12} exige entre 8 y 12.
-let patronClave = /^.{8,12}$/u;
-
-// Recibe una fecha escrita como texto y devuelve true si tiene el formato dd/mm/yyyy y existe.
-function fechaValida(texto) {
-    if (!patronFecha.test(texto)) {
+// Comprueba que el DNI tiene ocho cifras seguidas de una letra.
+function formatoDniValido(texto) {
+    if (texto.length !== 9) {
         return false;
     }
-    let partes = texto.split("/");
-    // Number convierte cada fragmento de texto en un número para construir la fecha.
-    let dia = Number(partes[0]);
-    let mes = Number(partes[1]);
-    let anio = Number(partes[2]);
-    // new Date(0) crea una fecha de partida. setUTCFullYear asigna año, mes y día;
-    // restamos 1 al mes porque para Date enero es el mes 0.
-    let fecha = new Date(0);
-    fecha.setUTCFullYear(anio, mes - 1, dia);
-    // Estos tres métodos leen el año, el mes y el día resultantes. Si escribimos
-    // 31/04, Date lo ajusta a 01/05: al comparar, detectamos que no existía.
-    return anio > 0 && fecha.getUTCFullYear() === anio &&
-        fecha.getUTCMonth() === mes - 1 && fecha.getUTCDate() === dia;
+    for (let i = 0; i < 8; i++) {
+        if (!esNumero(texto.charAt(i))) {
+            return false;
+        }
+    }
+    return esLetra(texto.charAt(8));
+}
+
+// Separa el texto por espacios y descarta los fragmentos vacíos.
+function palabrasDe(texto) {
+    let partes = texto.split(" ");
+    let palabras = [];
+    for (let i = 0; i < partes.length; i++) {
+        if (partes[i] !== "") {
+            palabras.push(partes[i]);
+        }
+    }
+    return palabras;
+}
+
+// Comprueba que la fecha existe de verdad, sin usar el objeto Date.
+function fechaValida(texto) {
+    if (texto.length !== 10) {
+        return false;
+    }
+    if (texto.charAt(2) !== "/" || texto.charAt(5) !== "/") {
+        return false;
+    }
+    for (let i = 0; i < texto.length; i++) {
+        if (i !== 2 && i !== 5 && !esNumero(texto.charAt(i))) {
+            return false;
+        }
+    }
+
+    let dia = Number(texto.substring(0, 2));
+    let mes = Number(texto.substring(3, 5));
+    let anio = Number(texto.substring(6, 10));
+
+    if (anio < 1 || mes < 1 || mes > 12 || dia < 1) {
+        return false;
+    }
+
+    // Días que tiene cada mes; febrero cambia a 29 en los años bisiestos.
+    let diasPorMes = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    if (anio % 4 === 0 && (anio % 100 !== 0 || anio % 400 === 0)) {
+        diasPorMes[1] = 29;
+    }
+
+    return dia <= diasPorMes[mes - 1];
+}
+
+// Comprueba el formato https://www.dominio.tresletras.
+function webValida(texto) {
+    if (!texto.startsWith("https://www.")) {
+        return false;
+    }
+
+    let resto = texto.substring(12);
+    let partes = resto.split(".");
+    if (partes.length !== 2) {
+        return false;
+    }
+
+    let dominio = partes[0];
+    let extension = partes[1];
+    if (dominio.length === 0 || extension.length !== 3) {
+        return false;
+    }
+    if (dominio.charAt(0) === "-" ||
+        dominio.charAt(dominio.length - 1) === "-") {
+        return false;
+    }
+
+    for (let i = 0; i < dominio.length; i++) {
+        let caracter = dominio.charAt(i);
+        if (!esLetra(caracter) && !esNumero(caracter) && caracter !== "-") {
+            return false;
+        }
+    }
+
+    for (let i = 0; i < extension.length; i++) {
+        if (!esLetra(extension.charAt(i))) {
+            return false;
+        }
+    }
+
+    return true;
 }
 
 // Recibe el input, elige la validación según su id y devuelve un mensaje de error.
@@ -73,29 +125,30 @@ function errorDelCampo(campo) {
     }
     switch (campo.id) {
         case "dni":
-            if (!patronDni.test(texto)) {
+            if (!formatoDniValido(texto)) {
                 return "El DNI debe tener ocho cifras y una letra.";
             }
             break;
         case "nombre":
-        case "apellidos":
-            // normalize unifica las representaciones equivalentes de letras acentuadas.
-            if (!patronNombre.test(texto.normalize())) {
+        case "apellidos": {
+            let palabras = palabrasDe(texto);
+            if (palabras.length !== 1 && palabras.length !== 2) {
                 return "Escribe una o dos palabras en el campo " + campo.id + ".";
             }
             break;
+        }
         case "fecha":
             if (!fechaValida(texto)) {
                 return "Escribe una fecha válida con el formato dd/mm/yyyy.";
             }
             break;
         case "web":
-            if (!patronWeb.test(texto)) {
+            if (!webValida(texto)) {
                 return "Usa el formato https://www.ejemplo.com, con tres letras al final.";
             }
             break;
         case "clave":
-            if (!patronClave.test(campo.value)) {
+            if (campo.value.length < 8 || campo.value.length > 12) {
                 return "La contraseña debe tener entre 8 y 12 caracteres.";
             }
             break;

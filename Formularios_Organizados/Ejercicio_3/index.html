@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejercicio 3: selección de aficiones</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Selección de aficiones</h1>
+    <form id="con-boton">
+        <h2>A. Mostrar con un botón</h2>
+        <fieldset>
+            <legend>¿Qué aficiones tienes?</legend>
+            <label><input type="checkbox" value="Lectura"> Lectura</label>
+            <label><input type="checkbox" value="Música"> Música</label>
+            <label><input type="checkbox" value="Deporte"> Deporte</label>
+        </fieldset>
+        <button type="submit">Mostrar selección</button>
+        <label for="resultado-manual">Aficiones seleccionadas:</label>
+        <textarea id="resultado-manual" rows="3" readonly></textarea>
+    </form>
+    <form id="automatico">
+        <h2>B. Actualizar al marcar o desmarcar</h2>
+        <fieldset>
+            <legend>¿Qué aficiones tienes?</legend>
+            <label><input type="checkbox" value="Lectura"> Lectura</label>
+            <label><input type="checkbox" value="Música"> Música</label>
+            <label><input type="checkbox" value="Deporte"> Deporte</label>
+        </fieldset>
+        <label for="resultado-automatico">Aficiones seleccionadas:</label>
+        <textarea id="resultado-automatico" rows="3" readonly></textarea>
+    </form>
+</body>
+</html>
